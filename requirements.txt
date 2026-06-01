@@ -1,0 +1,9 @@
+azure-ai-contentunderstanding
+azure-core
+azure-identity
+azure-storage-blob
+fastapi
+pydantic
+requests
+uvicorn
+pydantic-settings
